@@ -2,7 +2,8 @@
   <img src="assets/icon.png" alt="Show Folder Size Icon" width="112" />
 </p>
 
-<h1 align="center">Show Folder Size</h1>
+<h1 align="center">Folder Size Viewer
+</h1>
 
 <p align="center">
   A fast, lightweight, portable Windows 10/11 desktop app written in Rust that adds a <strong>"Show Folder Size"</strong> option to the File Explorer right-click menu and opens a dark-mode Explorer-style Details view showing both file and subfolder sizes.
