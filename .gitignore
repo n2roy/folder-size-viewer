@@ -1,0 +1,14 @@
+# Rust build output
+/target/
+
+# Local archives & scratch files
+*.rar
+*.zip
+tree.txt
+
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
