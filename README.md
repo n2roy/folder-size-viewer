@@ -10,7 +10,16 @@
 </p>
 
 ---
+## Screenshots
 
+### Explorer Details View
+![Explorer Details View](Screenshot.jpg)
+
+### Setup Mode
+![Setup Mode](Screenshot2.jpg)
+
+### Right-Click Context Menu
+![Right-Click Context Menu](Screenshot3.jpg)
 ## Features
 
 - **Single Portable Executable (No Console Window)**
