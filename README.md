@@ -12,14 +12,17 @@
 ---
 ## Screenshots
 
-### Explorer Details View
-![Explorer Details View](Screenshot.jpg)
+### Right-Click Context Menu
+![Right-Click Context Menu](Screenshot3.jpg)
 
 ### Setup Mode
 ![Setup Mode](Screenshot2.jpg)
 
-### Right-Click Context Menu
-![Right-Click Context Menu](Screenshot3.jpg)
+### Explorer Details View
+![Explorer Details View](Screenshot.jpg)
+
+
+
 ## Features
 
 - **Single Portable Executable (No Console Window)**
@@ -51,6 +54,13 @@ Run `ShowFolderSize-Setup-0.1.0.exe` (from Releases, or built via `installer\bui
 - Installs per-user into `%LOCALAPPDATA%\Programs\Show Folder Size` (no admin prompt).
 - Optionally creates a Desktop shortcut and registers the right-click context menu automatically.
 - Cleanly removes all registry keys on uninstall.
+
+<p align="center">
+  <a href="https://github.com/n2roy/folder-size-viewer/raw/main/dist/ShowFolderSize-Setup-0.1.0.exe">
+    <img src="https://img.shields.io/badge/Download-ShowFolderSize--Setup--0.1.0.exe-blue?style=for-the-badge&logo=windows" alt="Download Windows Installer" />
+  </a>
+</p>
+
 
 ### Option 2: Portable Mode
 1. Download or build `show_folder_size.exe`.
